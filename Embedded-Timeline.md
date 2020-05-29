@@ -32,12 +32,9 @@
     <div class="archive__item-body">
       <div align="center">
         <h3>Feed</h3>
-        <a class="twitter-timeline" 
-          href="https://twitter.com/myionio?ref_src=twsrc%5Etfw" 
-          data-width="350" 
-          data-height="450" 
-          data-dnt="true" 
-          data-chrome="noheader nofooter noscrollbar transparent">Tweets by @myionio</a>
+        <a class="twitter-timeline"
+        ...
+        >Tweets by @myionio</a>
         <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
       </div>
     </div>
