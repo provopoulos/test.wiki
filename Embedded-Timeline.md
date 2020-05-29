@@ -19,7 +19,7 @@
   data-chrome="noheader nofooter noscrollbar transparent">Tweets by @myionio</a> 
 <script async src="https://platform.twitter.com/widgets.js"></script>
 ```
-Και βρίσκεται στο αποθετήριο του θέματος @`ioniodi/minimal-ionio/_includes/twitter-module.html` ενώ η εκτέλεσή του προγματοποιείται από το αποθετήριο των δεδομένων @`ioniodi/site-gr/index.html` με την ρητή κλήση του αρχείου:
+Και βρίσκεται στο αποθετήριο του θέματος @`ioniodi/minimal-ionio/_includes/twitter-module.html` ενώ η εκτέλεσή του πραγματοποιείται από το αποθετήριο των δεδομένων @`ioniodi/site-gr/index.html` με την ρητή κλήση του αρχείου:
 ```
 {% include twitter-module.html %}
 ```
@@ -41,3 +41,4 @@
   </div>
 </div>
 ```
+Λεπτομέρειες σχετικά με την _εν λόγω δομή απεικόνισης_ και τον τρόπο λειτουργίας της, αναλύονται ενδελεχώς [στα σχόλια του ζητήματος](https://github.com/ioniodi/site-gr/pull/105#issuecomment-619644062).
