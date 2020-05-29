@@ -7,3 +7,17 @@
 
 Η υλοποίηση στηρίζεται στα [API](https://developer.twitter.com/en) για προγραμματιστές του Twitter.
 
+### Developer's Corner
+#### Twitter's API:
+Σύμφωνα με τις [παρεχόμενες δυνατότητες του API](https://developer.twitter.com/en/docs/twitter-for-websites/timelines/overview), ο κώδικας ενσωμάτωσης είναι ο εξής:
+```html
+<a class="twitter-timeline" 
+  href="https://twitter.com/myionio?ref_src=twsrc%5Etfw" 
+  data-width="350" 
+  data-height="450" 
+  data-dnt="true" 
+  data-chrome="noheader nofooter noscrollbar transparent">Tweets by @myionio</a> 
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+```
+Και βρίσκεται στο αποθετήριο του θέματος: `ioniodi/minimal-ionio/_includes/twitter-module.html` ενώ η εκτέλεσή του προγματοποιείται στο αποθετήριο των δεδομένων: `ioniodi/site-gr/index.html` με την ρητή κλήση του αρχείου:
+`{% include twitter-module.html %}`.
