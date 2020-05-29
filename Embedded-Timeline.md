@@ -23,3 +23,24 @@
 ```
 {% include twitter-module.html %}
 ```
+#### Minimal Mistakes Integration
+Η αναπαράσταση της [σειράς προτεινόμενων ανακοινώσεων](https://mmistakes.github.io/minimal-mistakes/docs/helpers/#feature-row) **έχει πολύ συγκεκριμένη και αυστηρή δομή** καθορισμένη από την λειτουργία της [feature_row()](https://github.com/mmistakes/minimal-mistakes/blob/master/_includes/feature_row) η οποία δεν παρέχει **εγγενή υποστήριξη** για δυναμικό περιεχόμενο τύπου Twitter Embedded Timeline.
+Ο κώδικας ενσωμάτωσης του χρονολογίου χρειάστηκε περαιτέρω τροποποιήσεις ώστε να ταιριάζει με την δομή απεικόνισης αντικειμένων της `feature_row()`,
+```html
+<div class="feature__item">
+  <div class="archive__item">
+    <div class="archive__item-body">
+      <div align="center">
+        <h3>Feed</h3>
+        <a class="twitter-timeline" 
+          href="https://twitter.com/myionio?ref_src=twsrc%5Etfw" 
+          data-width="350" 
+          data-height="450" 
+          data-dnt="true" 
+          data-chrome="noheader nofooter noscrollbar transparent">Tweets by @myionio</a> 
+        <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+      </div>
+    </div>
+  </div>
+</div>
+```
