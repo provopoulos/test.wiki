@@ -17,7 +17,7 @@
   data-height="450" 
   data-dnt="true" 
   data-chrome="noheader nofooter noscrollbar transparent">Tweets by @myionio</a> 
-<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<script async src="https://platform.twitter.com/widgets.js"></script>
 ```
 Και βρίσκεται στο αποθετήριο του θέματος @`ioniodi/minimal-ionio/_includes/twitter-module.html` ενώ η εκτέλεσή του προγματοποιείται από το αποθετήριο των δεδομένων @`ioniodi/site-gr/index.html` με την ρητή κλήση του αρχείου:
 ```
@@ -35,7 +35,7 @@
         <a class="twitter-timeline"
         ...
         >Tweets by @myionio</a>
-        <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+        <script async src="https://platform.twitter.com/widgets.js"></script>
       </div>
     </div>
   </div>
