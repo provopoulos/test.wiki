@@ -19,7 +19,7 @@
   data-chrome="noheader nofooter noscrollbar transparent">Tweets by @myionio</a> 
 <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ```
-Και βρίσκεται στο αποθετήριο του θέματος: `ioniodi/minimal-ionio/_includes/twitter-module.html` ενώ η εκτέλεσή του προγματοποιείται από το αποθετήριο των δεδομένων: `ioniodi/site-gr/index.html` με την ρητή κλήση του αρχείου:
+Και βρίσκεται στο αποθετήριο του θέματος @`ioniodi/minimal-ionio/_includes/twitter-module.html` ενώ η εκτέλεσή του προγματοποιείται από το αποθετήριο των δεδομένων @`ioniodi/site-gr/index.html` με την ρητή κλήση του αρχείου:
 ```
 {% include twitter-module.html %}
 ```
