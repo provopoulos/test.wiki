@@ -32,6 +32,18 @@
   </div>
 </div>
 ```
+Η `feature_row()` αναπαρίσταται από την κλάση `<div class="feature__wrapper">` μέσω CSS. Η κλάση αυτή είναι δομημένη έτσι ώστε να περιέχει διαφορετικά `<div class="feature__items">` αντικείμενα τα οποία είναι υπεύθυνα για την απεικόνιση των στηλών που εμφανίζονται στην αρχική σελίδα. Κάθε αντικείμενο, περιλαμβάνει άλλο ένα της μορφής `<div classs="archive__item">`, το οποίο με την σειρά του, περιέχει το πραγματικό περιεχόμενο (π.χ. ανακοίνωση).
+Είναι σημαντικό να αναφερθεί πως δεν προβλέπεται η χρήση εμφωλευμένων δομών από την `feature_row()`. Δηλαδή, η κλάση `<div class="feature__wrapper">` αναμένεται να περιέχει μια συλλογή από αντικείμενα και όχι άλλη κλάση. Η σωστή χρήση της `feature_row()` θα έχει ως αποτέλεσμα μια δομή αντίστοιχη της ακόλουθης:
+```html
+<div class="feature__wrapper">
+</div>
+<div class="feature__wrapper">
+     <div class="feature__items"> ... </div>
+     <div class="feature__items"> ... </div>
+     <div class="feature__items"> ... </div>
+</div>
+```
+Σε αντίθετη περίπτωση, είναι πιθανό να προκύψουν προβλήματα κατά την εμφάνιση του περιεχομένου, ιδιαίτερα σε φορητές συσκευές.
 Λεπτομέρειες σχετικά με την _εν λόγω δομή απεικόνισης_ και τον τρόπο λειτουργίας της, αναλύονται ενδελεχώς [στα σχόλια του ζητήματος](https://github.com/ioniodi/site-gr/pull/105#issuecomment-619644062).
 #### Related Issues/PRs:
 https://github.com/ioniodi/site-gr/issues/83,<br> https://github.com/ioniodi/minimal-ionio/pull/23,<br> https://github.com/ioniodi/site-gr/pull/105,<br> https://github.com/ioniodi/site-gr/pull/94.
