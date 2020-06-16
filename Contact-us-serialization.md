@@ -30,3 +30,8 @@ contact_info: # Collection of lists
 {%- endfor -%}
 ```
 Οντότητες όπως τα τηλέφωνα επικοινωνίας μεταξύ άλλων συμπεριλαμβάνουν τα κατάλληλα [Uniform Resource Identifiers (URIs)](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) προθέματα ώστε να παρέχουν την αντίστοιχη λειτουργικότητα.
+
+#### Map Coordinates + GMaps:
+Η υλοποίηση του χάρτη βασίζεται στο [jekyll-leaflet](https://davidjvitale.com/tech/jekyll-leaflet/) πρόσθετο (plug-in). Αξιοποιείται η λειτουργία των δεικτών για τον προσδιορισμό των συντεταγμένων των κτηρίων του Πανεπιστημίου. Ενδεικτικά παραδείγματα χρήσης του εν λόγω πρόσθετου είναι καταγεγραμμένα στην [επίσημη τεκμηρίωση](https://davidjvitale.com/tech/jekyll-leaflet/getting-started/).<br>
+Σύμφωνα με τα παραδείγματα αυτά, η δομή δεδομένων στη συγκεκριμένη περίπτωση, διαμορφώθηκε ως εξής:
+```YAML
