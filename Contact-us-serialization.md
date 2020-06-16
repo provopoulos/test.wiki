@@ -70,3 +70,10 @@ map_1:
 	<h5><a href="https://maps.google.com/maps/place/{{marker.latitude}},{{marker.longitude}}"> {{marker.popupContent}} </a></h5>
 {%- endfor -%}
 ```
+#### Related Issues/PRs:
+https://github.com/ioniodi/site-gr/issues/69,<br>
+https://github.com/ioniodi/site-gr/issues/142,<br>
+https://github.com/ioniodi/site-gr/issues/124,<br>
+https://github.com/ioniodi/sitegr/issues/1,<br>
+https://github.com/ioniodi/sitegr/pull/3,<br>
+https://github.com/ioniodi/minimal-ionio/pull/34.
