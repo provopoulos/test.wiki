@@ -18,3 +18,15 @@ contact_info: # Collection of lists
     -
   tel: [2661087760, 2661087761, 2661087763, 2661087766] # Single line
 ```
+#### Theme Integration:
+Η άντληση των παραπάνω δεδομένων (με την συγκεκριμένη ταξινόμηση) προς εμφάνιση από το θέμα πραγματοποιείται με πολλαπλές δομές επανάληψης (όπου είναι απαραίτητο) για την επιστροφή της εκάστοτε πληροφορίας.
+```html
+{% assign addr = site.data.contact["address"] %} <!-- Simplifies path -->
+<h5>{{addr.building}}<br>{{addr.street}}<br>{{addr.zip}}</h5> <!-- Returns values of B, S & Z keys -->
+
+{% assign cnt_info = site.data.contact["contact_info"] %} <!-- Simplifies path -->
+{%- for num in cnt_info.tel -%}
+	<h5><a href="tel:+30{{num}}">{{num}}</a></h5> <!-- Returns every element stored in 'tel' list. -->
+{%- endfor -%}
+```
+Οντότητες όπως τα τηλέφωνα επικοινωνίας μεταξύ άλλων συμπεριλαμβάνουν τα κατάλληλα [Uniform Resource Identifiers (URIs)](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) προθέματα ώστε να παρέχουν την αντίστοιχη λειτουργικότητα.
