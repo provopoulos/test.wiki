@@ -43,7 +43,7 @@
      <div class="feature__items"> ... </div>
 </div>
 ```
-Σε αντίθετη περίπτωση, είναι πιθανό να προκύψουν προβλήματα κατά την εμφάνιση του περιεχομένου, ιδιαίτερα σε φορητές συσκευές.
+Σε αντίθετη περίπτωση, είναι πιθανό να προκύψουν προβλήματα κατά την εμφάνιση του περιεχομένου, κυρίως σε φορητές συσκευές.
 Λεπτομέρειες σχετικά με την _εν λόγω δομή απεικόνισης_ και τον τρόπο λειτουργίας της, αναλύονται ενδελεχώς [στα σχόλια του ζητήματος](https://github.com/ioniodi/site-gr/pull/105#issuecomment-619644062).
 #### Related Issues/PRs:
 https://github.com/ioniodi/site-gr/issues/83,<br> https://github.com/ioniodi/minimal-ionio/pull/23,<br> https://github.com/ioniodi/site-gr/pull/105,<br> https://github.com/ioniodi/site-gr/pull/94.
